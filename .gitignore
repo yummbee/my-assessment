@@ -1,0 +1,10 @@
+# Local helper script (not part of the submission)
+run_docker.sh
+
+# Python / Jupyter artefacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
